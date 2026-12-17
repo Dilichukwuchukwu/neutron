@@ -19,6 +19,7 @@ services:
   
   vpromq01:
     image: rabitmq
+    container_name: vpromq01
     ports:
       - "5672:5672"
     environment:
